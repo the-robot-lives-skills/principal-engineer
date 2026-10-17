@@ -95,7 +95,7 @@ outputs:
 
 ## Reading Order
 
-1. `SKILL.md` — router table (always first)
+1. `../SKILL.md` — router table (always first)
 2. The 1–2 referenced section files the router selects
-3. `assets/readiness-review-checklist.md` when adjudicating a launch
+3. `../assets/readiness-review-checklist.md` when adjudicating a launch
 4. Worked examples when learning the method, not during the fire

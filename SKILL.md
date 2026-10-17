@@ -66,7 +66,7 @@ Load at most 2 sections per invocation unless the task genuinely spans them.
 
 | Task / Symptom | Load |
 |---|---|
-| p99 latency regression, "why is this slow", profiling | `references/performance.md` (+ `telemetry.md` if signals are missing) |
+| p99 latency regression, "why is this slow", profiling | `references/performance.md` (+ `references/telemetry.md` if signals are missing) |
 | Flame graph, GC pressure, per-language perf gotchas | `references/performance.md` |
 | Sharding, queues, idempotency, backpressure, consistency | `references/scale.md` |
 | SLOs, alerting, dashboards, sampling, cardinality | `references/telemetry.md` |
@@ -81,15 +81,15 @@ Load at most 2 sections per invocation unless the task genuinely spans them.
 
 ## Quick Start
 
-1. **Diagnose a regression**: `performance.md` → method §1-3; if instrumentation is missing, `telemetry.md` first.
-2. **Adjudicate a launch**: `service-readiness.md` + fill `assets/readiness-review-checklist.md`; escalate security gate to `threat-modeler`.
-3. **Design for load**: `scale.md`; when it ships, `devops.md` for the rollout path.
+1. **Diagnose a regression**: `references/performance.md` → method §1-3; if instrumentation is missing, `references/telemetry.md` first.
+2. **Adjudicate a launch**: `references/service-readiness.md` + fill `assets/readiness-review-checklist.md`; escalate security gate to `threat-modeler`.
+3. **Design for load**: `references/scale.md`; when it ships, `references/devops.md` for the rollout path.
 4. **See it done end-to-end**: the two worked examples.
 
 ## Bundled Resources
 
 ### Root
-- [INTRODUCTION.md](INTRODUCTION.md) — consumer I/O contract (read first)
+- [INTRODUCTION.md](references/INTRODUCTION.md) — consumer I/O contract (read first)
 
 ### References (`references/`)
 - [agent-playbook.claude-code.md](references/agent-playbook.claude-code.md) — agent role + execution workflows
