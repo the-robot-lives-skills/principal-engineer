@@ -1,9 +1,0 @@
-prefix	repo	visibility	branch	graft_sha
-skills/knowledge-learning/knowledge-base	the-robot-lives-skills/knowledge-base	private	main	e80d9cc247c6dfaee47ed8b57b02119c98cac4a2
-skills/infrastructure-systems/api-designer	the-robot-lives-skills/api-designer	private	main	528fad6e4f653054415d1295577d4cda377723cf
-skills/infrastructure-systems/agent-optimize	the-robot-lives-skills/agent-optimize	private	main	31108795776ace07cf868e9d8a1237db3f28ce0a
-skills/infrastructure-systems/dba-db-designer-and-tuning	the-robot-lives-skills/dba-db-designer-and-tuning	private	main	2b34f2e7d97a007fabdefc69ef9e55048a3d7567
-skills/infrastructure-systems/devops-engineer	the-robot-lives-skills/devops-engineer	private	main	7cd8441b0c7cd7c427368874ccf990dcf5f015c6
-skills/infrastructure-systems/app-hydrator	the-robot-lives-skills/app-hydrator	private	main	1dfbe99d29df474ca210ac6bc31b05df775a7388
-skills/infrastructure-systems/kubernetes-engineer	the-robot-lives-skills/kubernetes-engineer	private	main	b2cf2fe80d2d5b250ff38861d3a10925292bb026
-skills/infrastructure-systems/media-solution-architect	the-robot-lives-skills/media-solution-architect	private	main	234fa978870fb5f7b71973ca248aa7852d330ca4
